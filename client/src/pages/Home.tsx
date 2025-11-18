@@ -24,12 +24,13 @@ export default function Home() {
             <Button variant="ghost" onClick={() => navigate("/services")}>Services</Button>
             <Button variant="ghost" onClick={() => navigate("/features")}>Features</Button>
             <Button variant="ghost" onClick={() => navigate("/faq")}>FAQ</Button>
+            <Button variant="ghost" onClick={() => navigate("/global-accounts")}>DANVERSE</Button>
             {isAuthenticated ? (
-              <Button variant="outline" size="sm">
+              <Button variant="outline" size="sm" className="neon-glow hover-glow">
                 {user?.name || "Account"}
               </Button>
             ) : (
-              <Button size="sm" onClick={() => window.location.href = getLoginUrl()}>
+              <Button size="sm" onClick={() => window.location.href = getLoginUrl()} className="neon-glow hover-glow bg-primary text-primary-foreground">
                 Sign In
               </Button>
             )}
@@ -68,7 +69,7 @@ export default function Home() {
                 variant="outline"
                 size="lg"
                 onClick={() => navigate("/about")}
-                className="px-8 py-6 rounded-lg font-semibold text-lg transition-all duration-300"
+                className="neon-glow hover-glow px-8 py-6 rounded-lg font-semibold text-lg transition-all duration-300"
               >
                 Learn More
               </Button>
@@ -145,9 +146,9 @@ export default function Home() {
             </p>
             <Button
               size="lg"
-              className="neon-glow hover-glow bg-primary text-primary-foreground px-10 py-6 rounded-lg font-semibold text-lg transition-all duration-300"
+              className="neon-glow hover-glow bg-primary text-primary-foreground px-10 py-6 rounded-lg font-semibold text-lg transition-all duration-300 flex items-center gap-2"
             >
-              Start for Free
+              Start for Free <ArrowRight className="w-5 h-5" />
             </Button>
           </ScrollReveal>
         </div>

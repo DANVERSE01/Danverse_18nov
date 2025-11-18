@@ -67,6 +67,7 @@ export default function FAQ() {
             <Button variant="ghost" onClick={() => navigate("/services")}>Services</Button>
             <Button variant="ghost" onClick={() => navigate("/features")}>Features</Button>
             <Button variant="ghost" onClick={() => navigate("/faq")}>FAQ</Button>
+            <Button variant="ghost" onClick={() => navigate("/global-accounts")}>DANVERSE</Button>
           </div>
         </div>
       </nav>
@@ -92,7 +93,7 @@ export default function FAQ() {
                     onClick={() => setExpandedIndex(expandedIndex === index ? null : index)}
                     className="w-full px-6 py-4 flex justify-between items-center hover:bg-secondary/50 transition-colors"
                   >
-                    <h3 className="text-lg font-semibold text-left text-primary">{faq.question}</h3>
+                    <h3 className="text-lg font-semibold text-left gradient-text">{faq.question}</h3>
                     <ChevronDown
                       className={`w-5 h-5 text-accent transition-transform duration-300 ${
                         expandedIndex === index ? "transform rotate-180" : ""
@@ -112,7 +113,7 @@ export default function FAQ() {
           {/* CTA Section */}
           <ScrollReveal>
             <div className="mt-16 p-12 bg-secondary border border-border rounded-lg text-center">
-              <h2 className="text-3xl font-bold mb-4 text-foreground">Still Have Questions?</h2>
+              <h2 className="text-3xl font-bold mb-4 gradient-text">Still Have Questions?</h2>
               <p className="text-lg text-foreground/80 mb-8">
                 Get in touch with our team to discuss your specific needs.
               </p>
@@ -124,7 +125,7 @@ export default function FAQ() {
                   variant="outline"
                   size="lg"
                   onClick={() => window.location.href = "mailto:danverseai@outlook.com"}
-                  className="px-8 py-3 rounded-lg font-semibold"
+                  className="neon-glow hover-glow px-8 py-3 rounded-lg font-semibold"
                 >
                   Contact Us
                 </Button>

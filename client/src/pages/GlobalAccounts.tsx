@@ -21,6 +21,7 @@ export default function GlobalAccounts() {
             <Button variant="ghost" onClick={() => navigate("/services")}>Services</Button>
             <Button variant="ghost" onClick={() => navigate("/features")}>Features</Button>
             <Button variant="ghost" onClick={() => navigate("/faq")}>FAQ</Button>
+            <Button variant="ghost" onClick={() => navigate("/global-accounts")}>DANVERSE</Button>
           </div>
         </div>
       </nav>
@@ -38,8 +39,8 @@ export default function GlobalAccounts() {
           {/* Account Information */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
             <ScrollReveal delay={0}>
-              <div className="p-8 bg-card border border-border rounded-lg hover-glow">
-                <h3 className="text-2xl font-semibold mb-4 text-primary">Primary Contact</h3>
+              <div className="p-8 bg-card border border-border rounded-lg hover-glow card-hover">
+                <h3 className="text-2xl font-semibold mb-4 gradient-text">Primary Contact</h3>
                 <div className="space-y-3">
                   <p className="text-foreground/80">
                     <strong>Email:</strong> <a href="mailto:danverseai@outlook.com" className="text-accent hover:underline">danverseai@outlook.com</a>
@@ -52,8 +53,8 @@ export default function GlobalAccounts() {
             </ScrollReveal>
 
             <ScrollReveal delay={50}>
-              <div className="p-8 bg-card border border-border rounded-lg hover-glow">
-                <h3 className="text-2xl font-semibold mb-4 text-primary">Global Presence</h3>
+              <div className="p-8 bg-card border border-border rounded-lg hover-glow card-hover">
+                <h3 className="text-2xl font-semibold mb-4 gradient-text">Global Presence</h3>
                 <p className="text-foreground/80 mb-4">
                   We serve clients worldwide with a commitment to quality and innovation across all regions.
                 </p>
@@ -67,7 +68,7 @@ export default function GlobalAccounts() {
           {/* Services Availability */}
           <ScrollReveal>
             <section className="mb-16 p-8 bg-secondary border border-border rounded-lg">
-              <h2 className="text-3xl font-semibold mb-8 text-primary">Services Available Globally</h2>
+              <h2 className="text-3xl font-semibold mb-8 gradient-text">Services Available Globally</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="flex items-start gap-3">
                   <span className="text-accent text-xl">✓</span>

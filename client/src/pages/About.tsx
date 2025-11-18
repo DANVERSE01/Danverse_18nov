@@ -23,12 +23,13 @@ export default function About() {
             <Button variant="ghost" onClick={() => navigate("/services")}>Services</Button>
             <Button variant="ghost" onClick={() => navigate("/features")}>Features</Button>
             <Button variant="ghost" onClick={() => navigate("/faq")}>FAQ</Button>
+            <Button variant="ghost" onClick={() => navigate("/global-accounts")}>DANVERSE</Button>
             {isAuthenticated ? (
-              <Button variant="outline" size="sm">
+              <Button variant="outline" size="sm" className="neon-glow hover-glow">
                 {user?.name || "Account"}
               </Button>
             ) : (
-              <Button size="sm" onClick={() => window.location.href = getLoginUrl()}>
+              <Button size="sm" onClick={() => window.location.href = getLoginUrl()} className="neon-glow hover-glow bg-primary text-primary-foreground">
                 Sign In
               </Button>
             )}
@@ -46,7 +47,7 @@ export default function About() {
           <div className="space-y-8">
             <ScrollReveal>
             <section>
-              <h2 className="text-3xl font-semibold mb-4 text-primary">Our Mission</h2>
+              <h2 className="text-3xl font-semibold mb-4 gradient-text">Our Mission</h2>
               <p className="text-lg text-foreground/90 leading-relaxed">
                 DANVERSE is dedicated to providing advanced and future-forward creative solutions powered by artificial intelligence. 
                 We combine digital art, strategic consulting, and cutting-edge technology to help businesses and individuals excel in the digital age.
@@ -56,7 +57,7 @@ export default function About() {
 
             <ScrollReveal>
             <section>
-              <h2 className="text-3xl font-semibold mb-4 text-primary">What We Do</h2>
+              <h2 className="text-3xl font-semibold mb-4 gradient-text">What We Do</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-4">
                 We specialize in integrated solutions that transform your vision into reality:
               </p>
@@ -87,22 +88,22 @@ export default function About() {
 
             <ScrollReveal>
             <section>
-              <h2 className="text-3xl font-semibold mb-4 text-primary">Why Choose Us</h2>
+              <h2 className="text-3xl font-semibold mb-4 gradient-text">Why Choose Us</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="p-6 bg-card border border-border rounded-lg hover-glow">
-                  <h3 className="text-xl font-semibold mb-3 text-accent">Artistic Excellence</h3>
+                <div className="p-6 bg-card border border-border rounded-lg hover-glow card-hover">
+                  <h3 className="text-xl font-semibold mb-3 gradient-text">Artistic Excellence</h3>
                   <p className="text-foreground/80">We deliver cinematic, surreal productions that captivate and inspire.</p>
                 </div>
-                <div className="p-6 bg-card border border-border rounded-lg hover-glow">
-                  <h3 className="text-xl font-semibold mb-3 text-accent">Strategic Partnerships</h3>
+                <div className="p-6 bg-card border border-border rounded-lg hover-glow card-hover">
+                  <h3 className="text-xl font-semibold mb-3 gradient-text">Strategic Partnerships</h3>
                   <p className="text-foreground/80">We collaborate with industry leaders to ensure the highest standards.</p>
                 </div>
-                <div className="p-6 bg-card border border-border rounded-lg hover-glow">
-                  <h3 className="text-xl font-semibold mb-3 text-accent">AI-Powered Innovation</h3>
+                <div className="p-6 bg-card border border-border rounded-lg hover-glow card-hover">
+                  <h3 className="text-xl font-semibold mb-3 gradient-text">AI-Powered Innovation</h3>
                   <p className="text-foreground/80">We leverage cutting-edge AI technology to create unique solutions.</p>
                 </div>
-                <div className="p-6 bg-card border border-border rounded-lg hover-glow">
-                  <h3 className="text-xl font-semibold mb-3 text-accent">Trusted Expertise</h3>
+                <div className="p-6 bg-card border border-border rounded-lg hover-glow card-hover">
+                  <h3 className="text-xl font-semibold mb-3 gradient-text">Trusted Expertise</h3>
                   <p className="text-foreground/80">Our team brings years of experience in creative and tech services.</p>
                 </div>
               </div>
@@ -111,7 +112,7 @@ export default function About() {
 
             <ScrollReveal>
             <section className="text-center py-8">
-              <h2 className="text-3xl font-semibold mb-6 text-primary">Ready to Transform Your Vision?</h2>
+              <h2 className="text-3xl font-semibold mb-6 gradient-text">Ready to Transform Your Vision?</h2>
               <Button size="lg" className="neon-glow hover-glow bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold">
                 Start for Free
               </Button>

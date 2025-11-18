@@ -48,6 +48,7 @@ export default function Features() {
             <Button variant="ghost" onClick={() => navigate("/services")}>Services</Button>
             <Button variant="ghost" onClick={() => navigate("/features")}>Features</Button>
             <Button variant="ghost" onClick={() => navigate("/faq")}>FAQ</Button>
+            <Button variant="ghost" onClick={() => navigate("/global-accounts")}>DANVERSE</Button>
           </div>
         </div>
       </nav>
@@ -67,9 +68,9 @@ export default function Features() {
             {features.map((feature, index) => (
               <ScrollReveal key={index} delay={index * 50}>
                 <div
-                  className="p-8 bg-card border border-border rounded-lg hover-glow transition-all duration-300"
+                  className="p-8 bg-card border border-border rounded-lg hover-glow transition-all duration-300 card-hover"
                 >
-                  <h3 className="text-2xl font-semibold mb-3 text-primary">{feature.title}</h3>
+                  <h3 className="text-2xl font-semibold mb-3 gradient-text">{feature.title}</h3>
                   <p className="text-foreground/80 leading-relaxed">{feature.description}</p>
                 </div>
               </ScrollReveal>
